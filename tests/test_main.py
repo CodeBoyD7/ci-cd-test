@@ -1,6 +1,4 @@
-
-
-from app.main import health
+from app.main import greet, health
 
 
 def test_health_returns_ok():
@@ -9,3 +7,7 @@ def test_health_returns_ok():
     assert result["status"] == "ok"
     assert result["service"] == "production-engineering-lab"
     assert result["version"] == "1.0.0"
+
+
+def test_greet():
+    assert greet("Vasu") == "Hello, Vasu!"
